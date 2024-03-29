@@ -13,3 +13,7 @@ To install PostgreSQL, download the [EDB Installer](https://www.enterprisedb.com
 
 ### Setting up the project
 Clone the project from GitHub.
+
+#### Environment Variables
+1. Create a new file called `.env` in the `backend` folder.
+2. Populate it with required variables: `DATABASE_URL` and `JWT_SECRET`
